@@ -1,26 +1,12 @@
 # GDFT - PubMed Latest Papers
 
-**Update Time**: 2026-11-26
+**Update Time**: 2026-11-30
 **Search Range**: Last 30 days
 **Papers Found**: 9
 
 ---
 
-## 1. Perioperative Fluid Management and Renal Protection in Cytoreductive Surgery with Hyperthermic Intraperitoneal Chemotherapy (CRS/HIPEC): A Scoping Review.
-
-- **PMID**: [42796079](https://pubmed.ncbi.nlm.nih.gov/42796079/)
-- **Journal**: Journal of clinical medicine
-- **Publication Date**: 2026 Sep 20
-- **Authors**: Pasta Gilda, L'Acqua Camilla, Filetici Nicoletta, Bernardi Giulia, Cuomo Arturo et al.
-- **DOI**: https://doi.org/10.3390/jcm15187307
-
-### Abstract
-
-Background/Objectives: Cytoreductive surgery combined with hyperthermic intraperitoneal chemotherapy (CRS/HIPEC) is a complex, high-risk procedure associated with profound haemodynamic and metabolic perturbations. Perioperative fluid management and the risk of acute kidney injury (AKI) represent two of the most clinically significant and mechanistically interrelated anaesthetic challenges in this setting. This scoping review aimed to synthesise the current evidence on perioperative fluid therapy strategies and renal protection in CRS/HIPEC, examining the pathophysiological rationale, comparative outcomes of different fluid therapy strategies, haemodynamic monitoring modalities, AKI incidence and risk factors, and pharmacological nephroprotective strategies. Methods: The review followed PRISMA guidelines and was registered in the Open Science Framework (osf.io/864pr). Studies specifically addressing fluid management, haemodynamic monitoring, AKI, and nephroprotection in adult patients undergoing CRS/HIPEC were included. Results: Thirty-one studies met inclusion criteria across two thematic domains: 13 addressing fluid therapy (two RCTs, one systematic review, and 10 observational studies) and 18 addressing AKI and renal protection (two RCTs, one systematic review, and 15 observational studies). Liberal intraoperative fluid administration is independently associated with increased morbidity and prolonged hospital stay. Restrictive and goal-directed strategies appear safe and are associated with improved outcomes. AKI incidence ranges from 7.9% to 45.5% depending on chemotherapy regimen, with platin- and taxane-based HIPEC conferring the highest risk. Sodium thiosulfate, amifostine, and cilastatin demonstrate nephroprotective effects in retrospective cohorts; dexmedetomidine shows subclinical renal biomarker benefits in the only RCT identified. Conclusions: The available evidence supports restrictive and goal-directed fluid strategies guided by dynamic haemodynamic mon
-
----
-
-## 2. Alteration of sublingual microcirculation in anemic patients during gastric cancer surgery under goal-directed fluid therapy: a prospective cohort study.
+## 1. Alteration of sublingual microcirculation in anemic patients during gastric cancer surgery under goal-directed fluid therapy: a prospective cohort study.
 
 - **PMID**: [42879041](https://pubmed.ncbi.nlm.nih.gov/42879041/)
 - **Journal**: Journal of clinical monitoring and computing
@@ -31,6 +17,20 @@ Background/Objectives: Cytoreductive surgery combined with hyperthermic intraper
 ### Abstract
 
 Goal-directed fluid therapy (GDFT) relies primarily on macrocirculatory hemodynamic variables for optimizing fluid therapy. Patients undergoing gastric cancer surgery often present with anemia, which may impair microvascular endothelial function and tissue oxygenation. How preoperative anemia influences intraoperative sublingual microcirculation and macro- and micro-circulatory coherence under GDFT is not known. Patients undergoing open radical gastrectomy were divided into anemic and non‑anemic groups according to their hemoglobin (Hb) levels. All patients received GDFT guided by pulse pressure variation. Sublingual microcirculatory (microvascular flow index [MFI], proportion of perfused vessels [PPV], total and perfused vessel density) and macrocirculatory (cardiac index [CI] and mean arterial pressure [MAP]) variables were measured before (T0) and immediately after induction of general anesthesia (T1), after tumor resection (T2) and at the end of surgery (T3). Mixed linear models were used to compare intergroup differences in sublingual microcirculation over time, and to analyze the correlations between macro- and micro-circulatory variables. Correlations between preoperative Hb and changes in MFI from each intraoperative time point to T0 were additionally assessed. A total of 49 patients were analyzed in present study. MFI showed a significant group‑by‑time interaction between the two groups (P = 0.030). In anemic patients (n = 22), MFI was significantly lower than that in non‑anemic patients (n = 27) at T1 (P = 0.013), and between-group differences were no longer evident at T3 (P = 0.461) under GDFT, although MFI remained below baseline in both groups. PPV was lower in anemic patients at T2 (P = 0.010). Correlation analyses demonstrated that lower preoperative Hb levels were associated with greater reductions in ΔMFI from T1 to T0 (Pearson's r = 0.343, P = 0.016) and T2 to T0 (Spearman's ρ = 0.369, P = 0.009). No significant associations were found between macr
+
+---
+
+## 2. The Year in Cardiothoracic and Vascular Anesthesia: Selected Highlights From 2026.
+
+- **PMID**: [43103931](https://pubmed.ncbi.nlm.nih.gov/43103931/)
+- **Journal**: Journal of cardiothoracic and vascular anesthesia
+- **Publication Date**: 2026 Oct 13
+- **Authors**: Bhatt Himani V, Fritz Ashley Virginia, Feinman Jared W, Subramani Sudhakar, Malhotra Anita K et al.
+- **DOI**: https://doi.org/10.1053/j.jvca.2026.10.017
+
+### Abstract
+
+This special article is the nineteenth in an annual series for the Journal of Cardiothoracic and Vascular Anesthesia. The literature highlights in the specialty for 2026 begin with an update on prehabilitation and enhanced recovery after cardiac surgery, with a focus on the evidence for prehabilitation, goal-directed fluid therapy, and postoperative fast-track recovery pathways. The second major theme focuses cardiac surgery, with discussions of the long-term implications of postoperative atrial fibrillation, updated consensus recommendations on the diagnosis and management of heparin-induced thrombocytopenia, and comparative outcomes between reoperative surgical mitral valve replacement and transcatheter mitral valve-in-valve therapy. The third theme focuses on cardiothoracic transplantation, with discussions of an updated consensus definition of early graft dysfunction after heart transplantation, controlled-temperature donor heart preservation, and the evolving role of extracorporeal life support as a bridge to lung transplantation. The fourth theme focuses on mechanical circulatory support, with discussions of outcomes with the Impella CP in different etiologies of cardiogenic shock, left ventricular unloading during high-risk percutaneous coronary intervention, and the use of levosimendan to facilitate weaning from venoarterial extracorporeal membrane oxygenation. The fifth theme is an update on medical cardiology, highlighting a novel transcatheter edge-to-edge repair system for primary mitral regurgitation, pulsed field ablation as initial therapy for persistent atrial fibrillation, and the optimal duration of dual antiplatelet therapy in patients at high bleeding risk.
 
 ---
 
