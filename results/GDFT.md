@@ -1,6 +1,6 @@
 # GDFT - PubMed Latest Papers
 
-**Update Time**: 2026-12-04
+**Update Time**: 2026-12-07
 **Search Range**: Last 30 days
 **Papers Found**: 9
 
