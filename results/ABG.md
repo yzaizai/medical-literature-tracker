@@ -1,6 +1,6 @@
 # ABG - PubMed Latest Papers
 
-**Update Time**: 2026-12-07
+**Update Time**: 2026-12-10
 **Search Range**: Last 30 days
 **Papers Found**: 9
 
