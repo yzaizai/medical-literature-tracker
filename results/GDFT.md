@@ -1,12 +1,26 @@
 # GDFT - PubMed Latest Papers
 
-**Update Time**: 2026-12-24
+**Update Time**: 2026-12-28
 **Search Range**: Last 30 days
 **Papers Found**: 9
 
 ---
 
-## 1. The Year in Cardiothoracic and Vascular Anesthesia: Selected Highlights From 2026.
+## 1. Postoperative acute kidney injury in thoracic noncardiac surgery: incidence, impact on outcomes, risk and protective factors, and evolving preventive strategies.
+
+- **PMID**: [43033141](https://pubmed.ncbi.nlm.nih.gov/43033141/)
+- **Journal**: Current opinion in anaesthesiology
+- **Publication Date**: 2027 Feb 01
+- **Authors**: Ishikawa Seiji, Kawagoe Izumi
+- **DOI**: https://doi.org/10.1097/ACO.0000000000001721
+
+### Abstract
+
+**PURPOSE OF REVIEW**: Postoperative acute kidney injury (AKI) significantly impairs short- and long-term clinical outcomes after thoracic noncardiac surgery, including increased mortality and prolonged hospitalization. This review synthesizes current evidence on the incidence, prognostic impact, risk factors, and evolving preventive strategies for AKI in thoracic surgery. **RECENT FINDINGS**: Intraoperative fluid imbalance and hypotension are robust, modifiable risk factors for AKI. While goal-directed fluid therapy and machine learning-based Acumen Hypotension Prediction Index (Edwards Lifesciences, Irvine, California, USA) monitoring effectively optimize intraoperative hemodynamics and reduce hypotensive episodes, recent clinical trials and meta-analyses indicate they do not directly reduce postoperative AKI rates after general thoracic surgery. However, optimizing drug administration - such as continuous intravenous tacrolimus and shortened vancomycin duration - has demonstrated clinical benefit. Furthermore, evidence outside thoracic surgery demonstrates that the biomarker-guided Kidney Disease: Improving Global Outcomes care bundle significantly decreases moderate-to-severe AKI in high-risk surgical populations, suggesting potential applicability in thoracic surgical care. **SUMMARY**: Given the multifactorial etiology of AKI, single hemodynamic interventions alone are insufficient for prevention. Perioperative care should integrate multimodality strategies, including optimal fluid and pressure management, pharmacological stewardship, and high-risk screening with care bundles. Further studies are needed to establish tailored preventive protocols, particularly for high-risk thoracic procedures such as lung transplantation and pneumonectomy.
+
+---
+
+## 2. The Year in Cardiothoracic and Vascular Anesthesia: Selected Highlights From 2026.
 
 - **PMID**: [43103931](https://pubmed.ncbi.nlm.nih.gov/43103931/)
 - **Journal**: Journal of cardiothoracic and vascular anesthesia
@@ -17,20 +31,6 @@
 ### Abstract
 
 This special article is the nineteenth in an annual series for the Journal of Cardiothoracic and Vascular Anesthesia. The literature highlights in the specialty for 2026 begin with an update on prehabilitation and enhanced recovery after cardiac surgery, with a focus on the evidence for prehabilitation, goal-directed fluid therapy, and postoperative fast-track recovery pathways. The second major theme focuses cardiac surgery, with discussions of the long-term implications of postoperative atrial fibrillation, updated consensus recommendations on the diagnosis and management of heparin-induced thrombocytopenia, and comparative outcomes between reoperative surgical mitral valve replacement and transcatheter mitral valve-in-valve therapy. The third theme focuses on cardiothoracic transplantation, with discussions of an updated consensus definition of early graft dysfunction after heart transplantation, controlled-temperature donor heart preservation, and the evolving role of extracorporeal life support as a bridge to lung transplantation. The fourth theme focuses on mechanical circulatory support, with discussions of outcomes with the Impella CP in different etiologies of cardiogenic shock, left ventricular unloading during high-risk percutaneous coronary intervention, and the use of levosimendan to facilitate weaning from venoarterial extracorporeal membrane oxygenation. The fifth theme is an update on medical cardiology, highlighting a novel transcatheter edge-to-edge repair system for primary mitral regurgitation, pulsed field ablation as initial therapy for persistent atrial fibrillation, and the optimal duration of dual antiplatelet therapy in patients at high bleeding risk.
-
----
-
-## 2. Postoperative acute kidney injury in thoracic noncardiac surgery: incidence, impact on outcomes, risk and protective factors, and evolving preventive strategies.
-
-- **PMID**: [43033141](https://pubmed.ncbi.nlm.nih.gov/43033141/)
-- **Journal**: Current opinion in anaesthesiology
-- **Publication Date**: 2026 Nov 17
-- **Authors**: Ishikawa Seiji, Kawagoe Izumi
-- **DOI**: https://doi.org/10.1097/ACO.0000000000001721
-
-### Abstract
-
-**PURPOSE OF REVIEW**: Postoperative acute kidney injury (AKI) significantly impairs short- and long-term clinical outcomes after thoracic noncardiac surgery, including increased mortality and prolonged hospitalization. This review synthesizes current evidence on the incidence, prognostic impact, risk factors, and evolving preventive strategies for AKI in thoracic surgery. **RECENT FINDINGS**: Intraoperative fluid imbalance and hypotension are robust, modifiable risk factors for AKI. While goal-directed fluid therapy and machine learning-based Acumen Hypotension Prediction Index (Edwards Lifesciences, Irvine, California, USA) monitoring effectively optimize intraoperative hemodynamics and reduce hypotensive episodes, recent clinical trials and meta-analyses indicate they do not directly reduce postoperative AKI rates after general thoracic surgery. However, optimizing drug administration - such as continuous intravenous tacrolimus and shortened vancomycin duration - has demonstrated clinical benefit. Furthermore, evidence outside thoracic surgery demonstrates that the biomarker-guided Kidney Disease: Improving Global Outcomes care bundle significantly decreases moderate-to-severe AKI in high-risk surgical populations, suggesting potential applicability in thoracic surgical care. **SUMMARY**: Given the multifactorial etiology of AKI, single hemodynamic interventions alone are insufficient for prevention. Perioperative care should integrate multimodality strategies, including optimal fluid and pressure management, pharmacological stewardship, and high-risk screening with care bundles. Further studies are needed to establish tailored preventive protocols, particularly for high-risk thoracic procedures such as lung transplantation and pneumonectomy.
 
 ---
 
