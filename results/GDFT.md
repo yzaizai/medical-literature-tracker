@@ -1,12 +1,26 @@
 # GDFT - PubMed Latest Papers
 
-**Update Time**: 2026-12-28
+**Update Time**: 2026-12-31
 **Search Range**: Last 30 days
 **Papers Found**: 9
 
 ---
 
-## 1. Postoperative acute kidney injury in thoracic noncardiac surgery: incidence, impact on outcomes, risk and protective factors, and evolving preventive strategies.
+## 1. The Year in Cardiothoracic and Vascular Anesthesia: Selected Highlights From 2026.
+
+- **PMID**: [43103931](https://pubmed.ncbi.nlm.nih.gov/43103931/)
+- **Journal**: Journal of cardiothoracic and vascular anesthesia
+- **Publication Date**: 2027 Jan
+- **Authors**: Bhatt Himani V, Fritz Ashley Virginia, Feinman Jared W, Subramani Sudhakar, Malhotra Anita K et al.
+- **DOI**: https://doi.org/10.1053/j.jvca.2026.10.017
+
+### Abstract
+
+This special article is the nineteenth in an annual series for the Journal of Cardiothoracic and Vascular Anesthesia. The literature highlights in the specialty for 2026 begin with an update on prehabilitation and enhanced recovery after cardiac surgery, with a focus on the evidence for prehabilitation, goal-directed fluid therapy, and postoperative fast-track recovery pathways. The second major theme focuses cardiac surgery, with discussions of the long-term implications of postoperative atrial fibrillation, updated consensus recommendations on the diagnosis and management of heparin-induced thrombocytopenia, and comparative outcomes between reoperative surgical mitral valve replacement and transcatheter mitral valve-in-valve therapy. The third theme focuses on cardiothoracic transplantation, with discussions of an updated consensus definition of early graft dysfunction after heart transplantation, controlled-temperature donor heart preservation, and the evolving role of extracorporeal life support as a bridge to lung transplantation. The fourth theme focuses on mechanical circulatory support, with discussions of outcomes with the Impella CP in different etiologies of cardiogenic shock, left ventricular unloading during high-risk percutaneous coronary intervention, and the use of levosimendan to facilitate weaning from venoarterial extracorporeal membrane oxygenation. The fifth theme is an update on medical cardiology, highlighting a novel transcatheter edge-to-edge repair system for primary mitral regurgitation, pulsed field ablation as initial therapy for persistent atrial fibrillation, and the optimal duration of dual antiplatelet therapy in patients at high bleeding risk.
+
+---
+
+## 2. Postoperative acute kidney injury in thoracic noncardiac surgery: incidence, impact on outcomes, risk and protective factors, and evolving preventive strategies.
 
 - **PMID**: [43033141](https://pubmed.ncbi.nlm.nih.gov/43033141/)
 - **Journal**: Current opinion in anaesthesiology
@@ -17,20 +31,6 @@
 ### Abstract
 
 **PURPOSE OF REVIEW**: Postoperative acute kidney injury (AKI) significantly impairs short- and long-term clinical outcomes after thoracic noncardiac surgery, including increased mortality and prolonged hospitalization. This review synthesizes current evidence on the incidence, prognostic impact, risk factors, and evolving preventive strategies for AKI in thoracic surgery. **RECENT FINDINGS**: Intraoperative fluid imbalance and hypotension are robust, modifiable risk factors for AKI. While goal-directed fluid therapy and machine learning-based Acumen Hypotension Prediction Index (Edwards Lifesciences, Irvine, California, USA) monitoring effectively optimize intraoperative hemodynamics and reduce hypotensive episodes, recent clinical trials and meta-analyses indicate they do not directly reduce postoperative AKI rates after general thoracic surgery. However, optimizing drug administration - such as continuous intravenous tacrolimus and shortened vancomycin duration - has demonstrated clinical benefit. Furthermore, evidence outside thoracic surgery demonstrates that the biomarker-guided Kidney Disease: Improving Global Outcomes care bundle significantly decreases moderate-to-severe AKI in high-risk surgical populations, suggesting potential applicability in thoracic surgical care. **SUMMARY**: Given the multifactorial etiology of AKI, single hemodynamic interventions alone are insufficient for prevention. Perioperative care should integrate multimodality strategies, including optimal fluid and pressure management, pharmacological stewardship, and high-risk screening with care bundles. Further studies are needed to establish tailored preventive protocols, particularly for high-risk thoracic procedures such as lung transplantation and pneumonectomy.
-
----
-
-## 2. The Year in Cardiothoracic and Vascular Anesthesia: Selected Highlights From 2026.
-
-- **PMID**: [43103931](https://pubmed.ncbi.nlm.nih.gov/43103931/)
-- **Journal**: Journal of cardiothoracic and vascular anesthesia
-- **Publication Date**: 2026 Oct 13
-- **Authors**: Bhatt Himani V, Fritz Ashley Virginia, Feinman Jared W, Subramani Sudhakar, Malhotra Anita K et al.
-- **DOI**: https://doi.org/10.1053/j.jvca.2026.10.017
-
-### Abstract
-
-This special article is the nineteenth in an annual series for the Journal of Cardiothoracic and Vascular Anesthesia. The literature highlights in the specialty for 2026 begin with an update on prehabilitation and enhanced recovery after cardiac surgery, with a focus on the evidence for prehabilitation, goal-directed fluid therapy, and postoperative fast-track recovery pathways. The second major theme focuses cardiac surgery, with discussions of the long-term implications of postoperative atrial fibrillation, updated consensus recommendations on the diagnosis and management of heparin-induced thrombocytopenia, and comparative outcomes between reoperative surgical mitral valve replacement and transcatheter mitral valve-in-valve therapy. The third theme focuses on cardiothoracic transplantation, with discussions of an updated consensus definition of early graft dysfunction after heart transplantation, controlled-temperature donor heart preservation, and the evolving role of extracorporeal life support as a bridge to lung transplantation. The fourth theme focuses on mechanical circulatory support, with discussions of outcomes with the Impella CP in different etiologies of cardiogenic shock, left ventricular unloading during high-risk percutaneous coronary intervention, and the use of levosimendan to facilitate weaning from venoarterial extracorporeal membrane oxygenation. The fifth theme is an update on medical cardiology, highlighting a novel transcatheter edge-to-edge repair system for primary mitral regurgitation, pulsed field ablation as initial therapy for persistent atrial fibrillation, and the optimal duration of dual antiplatelet therapy in patients at high bleeding risk.
 
 ---
 
@@ -48,7 +48,21 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 
 ---
 
-## 4. Reduced Readmission in Post-Discharge Recovery Program After Emergency Abdominal Surgery.
+## 4. Integrated Perioperative Recovery in High-Risk Surgical Patients: A Systematic Review of Multimodal Analgesia, Anesthetic Optimization, and Enhanced Recovery Strategies.
+
+- **PMID**: [43248335](https://pubmed.ncbi.nlm.nih.gov/43248335/)
+- **Journal**: Cureus
+- **Publication Date**: 2026 Nov
+- **Authors**: Patil Kalpesh, Bansod Prasad Y, Prasad Sanjit, Singh V P, Gupta Shashank et al.
+- **DOI**: https://doi.org/10.7759/cureus.120223
+
+### Abstract
+
+Integrated perioperative recovery strategies are increasingly used to improve postoperative outcomes in high-risk surgical patients through coordinated anesthetic, analgesic, physiological, and rehabilitation approaches. This systematic review evaluates randomized controlled trials (RCTs) examining enhanced recovery after surgery (ERAS) pathways, multimodal analgesia, opioid-sparing or opioid-free anesthesia, regional analgesia, respiratory prehabilitation, and goal-directed fluid therapy. Studies published between 2016 and 2026 were screened according to predefined eligibility criteria, and 11 RCTs were included in the qualitative synthesis. Methodological quality was assessed using the Cochrane Risk of Bias 2 tool. Across the included studies, integrated recovery strategies were generally associated with improved pain control, reduced perioperative opioid exposure, lower rates of postoperative nausea and vomiting, enhanced gastrointestinal and pulmonary recovery, earlier mobilization, and improved quality of recovery. However, complete opioid avoidance and goal-directed fluid therapy did not consistently provide superior outcomes across all surgical populations. Variation in procedures, interventions, comparator strategies, outcome measures, and follow-up periods limited direct comparison and statistical pooling. The evidence supports individualized, multimodal perioperative care rather than reliance on a single intervention. Larger multicenter trials with standardized outcomes and longer follow-up are required to identify the most effective procedure-specific recovery strategies.
+
+---
+
+## 5. Reduced Readmission in Post-Discharge Recovery Program After Emergency Abdominal Surgery.
 
 - **PMID**: [43216998](https://pubmed.ncbi.nlm.nih.gov/43216998/)
 - **Journal**: ANZ journal of surgery
@@ -62,7 +76,7 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 
 ---
 
-## 5. Comparison of the effects of normal saline versus Plasma-Lyte® on acid-base balance during living donor kidney transplantation surgery using goal-directed fluid therapy based on pulse pressure variation- a randomised controlled trial.
+## 6. Comparison of the effects of normal saline versus Plasma-Lyte® on acid-base balance during living donor kidney transplantation surgery using goal-directed fluid therapy based on pulse pressure variation- a randomised controlled trial.
 
 - **PMID**: [43026518](https://pubmed.ncbi.nlm.nih.gov/43026518/)
 - **Journal**: BMC anesthesiology
@@ -76,7 +90,7 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 
 ---
 
-## 6. Systolic blood pressure-adjusted stroke volume variation for intravascular volume assessment during norepinephrine infusion in elective craniotomy.
+## 7. Systolic blood pressure-adjusted stroke volume variation for intravascular volume assessment during norepinephrine infusion in elective craniotomy.
 
 - **PMID**: [43068162](https://pubmed.ncbi.nlm.nih.gov/43068162/)
 - **Journal**: American journal of translational research
@@ -90,7 +104,7 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 
 ---
 
-## 7. Plethysmographic variability index as a measure of fluid responsiveness in patients undergoing major open onco-abdominal surgeries: A prospective observational study.
+## 8. Plethysmographic variability index as a measure of fluid responsiveness in patients undergoing major open onco-abdominal surgeries: A prospective observational study.
 
 - **PMID**: [43048758](https://pubmed.ncbi.nlm.nih.gov/43048758/)
 - **Journal**: Journal of anaesthesiology, clinical pharmacology
@@ -104,7 +118,7 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 
 ---
 
-## 8. The effect of goal-directed fluid therapy on endothelial glycocalyx and short-term postoperative recovery quality in older patients undergoing laparoscopic hernia or gallbladder surgery: a randomized controlled double-blind clinical study.
+## 9. The effect of goal-directed fluid therapy on endothelial glycocalyx and short-term postoperative recovery quality in older patients undergoing laparoscopic hernia or gallbladder surgery: a randomized controlled double-blind clinical study.
 
 - **PMID**: [42952895](https://pubmed.ncbi.nlm.nih.gov/42952895/)
 - **Journal**: Frontiers in medicine
@@ -115,19 +129,5 @@ Goal-directed fluid therapy (GDFT) individualizes perioperative fluid administra
 ### Abstract
 
 **BACKGROUND**: This study aimed to observe the effects of intraoperative goal-directed fluid therapy on postoperative recovery in older patients undergoing laparoscopic hernia or gallbladder surgery. **METHODS**: A total of 60 older patients were randomly assigned to the control group (C group) and the goal- directed fluid therapy group (G group). The primary outcome was the plasma concentration of syndecan-1. The secondary outcomes were the plasma concentrations of tumor necrosis factor alpha (TNF-α), interleukin-1 (IL-1), intercellular adhesion molecule-1 (ICAM-1), and vascular cell adhesion molecule-1 (VCAM-1); mean arterial pressure; heart rate; regional cerebral oxygen saturation; intraoperative dopamine dosage; QoR-15 scale score; hematocrit; and postoperative adverse events. **RESULTS**: Compared with the C group, the G group showed decreased plasma concentrations of ICAM-1 at the end of surgery and 24 h after surgery (P = 0.010 and 0.005, respectively), decreased plasma concentrations of syndecan-1 at the end of surgery (P = 0.049), more significantly decreased plasma concentrations of VCAM-1 at the end of surgery and 24 h after surgery (P < 0.001 and P = 0.017, respectively), and decreased plasma concentrations of IL-1β at the end of surgery and 24 h after surgery (P = 0.009 and 0.008, respectively). The C group showed increased plasma concentration of TNF-α at the end of surgery and 24 h after surgery compared with those before surgery (P = 0.003 and 0.023, respectively). Compared with the C group, the QoR-15 scores were higher at 24, 48, and 72 h after surgery (P = 0.001, 0.001, and 0.005, respectively) in the treatment group. **CONCLUSION**: Intraoperative goal-directed fluid therapy in non-critically ill older patients may alleviate endothelial glycocalyx degradation with a lower incidence of adverse events. **CLINICAL TRIAL REGISTRATION**: http://www.chictr.org.cn/, Chinese Clinical Trial Registry ChiCTR2500097999.
-
----
-
-## 9. Anaesthesia management of a giant retroperitoneal liposarcoma: a case report and literature review.
-
-- **PMID**: [42923201](https://pubmed.ncbi.nlm.nih.gov/42923201/)
-- **Journal**: Frontiers in surgery
-- **Publication Date**: 2026
-- **Authors**: Huo Fei, An Bin, Liang Hansheng, Sun Liang, Xiao Mengmeng et al.
-- **DOI**: https://doi.org/10.3389/fsurg.2026.1901393
-
-### Abstract
-
-Soft tissue sarcomas account for less than 1% of all malignant tumors, of which 10∼15% are located in the retroperitoneum, and liposarcoma constitutes 20% of all soft tissue sarcomas. Of note, retroperitoneal liposarcoma is a rare malignant tumor, with recurrence and asymptomatic characteristics at the initial stage until the liposarcoma is large enough to compress abdominal organs. Those larger than 20 kg, known as "giant liposarcomas," are extremely rare. Most retroperitoneal liposarcoma represents expansive growth, and lymph node metastasis or distant metastasis is rarely reported, making surgical resection as the most effective treatment. Because giant retroperitoneal liposarcomas can cause substantial compression of abdominal and retroperitoneal structures, perioperative management may be complicated by impaired venous return, respiratory compromise, hemodynamic instability, difficult tumor dissection, and major blood loss. Current consensus emphasizes management of primary retroperitoneal sarcoma in experienced multidisciplinary centers. In addition, recent perioperative literature highlights the importance of individualized preoperative optimization, invasive hemodynamic monitoring, goal-directed fluid therapy, adequate blood-product preparation, and structured postoperative care. In this context, we reported a case of a giant retroperitoneal liposarcoma with a diameter 52 cm× 38 cm×30 cm and a weight of 31 kg. Through multidisciplinary team (MDT) consultation, the tumor compressing the surrounding organs was successfully removed.
 
 ---
